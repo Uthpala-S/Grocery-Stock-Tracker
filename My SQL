@@ -1,0 +1,11 @@
+create database grocery;
+use grocery;
+create table iteams(
+id int auto_increment primary key,
+name varchar(50),
+price decimal(10,2),
+stock int)
+insert into iteams ( name,price,stock ) values ("Rice",100.67,34), ("Milk",30.41,15),("Sugar",41.23,0)
+select * from iteams;
+select * from iteams where stock>0;
+select * from iteams where stock>0 order by price desc;
